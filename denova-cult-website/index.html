@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<!--
+  DENOVA CULT — Denim Baggy Jeans store
+  =====================================
+  HOW TO RUN: see README.md (step-by-step guide).
+  Short version: open this folder in VS Code, install the
+  "Live Server" extension, right-click index.html -> "Open with
+  Live Server". The site opens at http://127.0.0.1:5500
+
+  Files:
+    index.html      -> this page (structure)
+    css/styles.css  -> design, colors, animations
+    js/data.js      -> EDIT price / colors / photos here
+    js/app.js       -> shop logic (cart, checkout, admin...)
+    assets/         -> logo + product photos
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DENOVA CULT — Denim Baggy Jeans | Rs. 2,000, Free Delivery in Pakistan</title>
+  <meta name="description" content="DENOVA CULT Denim Baggy Jeans with elastic waist, drawstring and side pockets. Rs. 2,000, sizes 30-36, free delivery all over Pakistan. COD or advance payment." />
+  <link rel="icon" href="assets/logo/denova-cult-logo-transparent.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800;900&family=Archivo+Black&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=20270101-product-gallery-fix" />
+</head>
+<body>
+  <!-- Top announcement bar -->
+  <div class="topbar">
+    <span>Free delivery all over Pakistan</span>
+    <span class="topbar-dot">•</span>
+    <span>COD &amp; Advance Payment</span>
+    <span class="topbar-dot hide-sm">•</span>
+    <span class="hide-sm">Returns &amp; exchange within 7 days</span>
+  </div>
+
+  <!-- Header: animated logo + navigation + cart -->
+  <header class="header">
+    <a class="brand" href="#/home" aria-label="DENOVA CULT home">
+      <span class="logo-plate" id="header-logo"></span>
+    </a>
+    <nav class="nav" id="main-nav" aria-label="Main navigation"></nav>
+    <div class="header-actions">
+      <a class="btn btn-blue btn-sm header-track" href="#/track">Track order</a>
+      <a class="btn btn-blue btn-sm" href="#/admin">Admin panel</a>
+      <button class="btn btn-blue btn-sm cart-btn" id="cart-open" type="button">
+        🛒 Cart <span class="cart-count" id="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation"></nav>
+
+  <!-- Page content is rendered here by js/app.js -->
+  <main id="app"></main>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer"></footer>
+
+  <!-- Sliding cart drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart" hidden>
+    <div class="drawer-head">
+      <h2>Your Cart</h2>
+      <button class="icon-btn" id="cart-close" type="button" aria-label="Close cart">✕</button>
+    </div>
+    <div id="drawer-body"></div>
+  </aside>
+
+  <!-- Toast message -->
+  <div class="toast" id="toast" hidden></div>
+
+  <!-- Floating WhatsApp button (link set by js/app.js) -->
+  <a class="wa-float" id="wa-float" href="https://wa.me/923281358504" target="_blank" rel="noopener noreferrer" data-wa aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4 29l7.6-2c1.3.7 2.8 1.1 4.4 1.1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.6c-1.5 0-2.9-.4-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3c-.8-1.3-1.3-2.8-1.3-4.4C7.7 10.6 11.4 6.9 16 6.9s8.3 3.7 8.3 8.3-3.7 9.4-8.3 9.4zm4.6-6.3c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1-2.4-1.2-4-2.1-5.5-4.8-.4-.7.4-.7 1.1-2.2.1-.2 0-.4 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.9.9-1.1 2.2-.2 4 .9 1.9 2.1 3.4 3.6 4.6 1.9 1.5 3.4 2 4.6 2.2.6.1 1.2.1 1.6-.2.5-.3 1.1-.9 1.2-1.4.2-.6.2-1 .1-1.1 0-.1-.2-.2-.4-.3z"/></svg>
+    <span class="hide-sm">WhatsApp us</span>
+  </a>
+
+  <script src="js/data.js?v=20270101-product-gallery-fix"></script>
+  <script src="js/app.js?v=20270101-product-gallery-fix"></script>
+</body>
+</html>

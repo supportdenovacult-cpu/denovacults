@@ -1,0 +1,20 @@
+DENOVA CULT WEBSITE - START HERE
+================================
+1. Extract (unzip) this folder first. Do not run from inside the zip.
+   UPDATING? Delete the OLD denova-cult-website folder first, extract
+   fresh, then in the browser press Ctrl+Shift+R and Ctrl+0 (100% zoom)
+   so old cached/stacked pictures cannot come back.
+2. Open VS Code -> File -> Open Folder -> select this "denova-cult-website" folder.
+3. Install the "Live Server" extension (Extensions icon, search "Live Server").
+4. Right-click index.html -> "Open with Live Server".
+5. Browser opens http://127.0.0.1:5500  (your website on localhost)
+
+Latest update included (2027-01-01): Admin panel photo upload size FIXED
+(bari phone photo automatically resize + compress ho kar save hoti hai,
+"too large" error khatam; photo par x button se remove bhi ho sakti hai),
+white-plate animated logo, all-blue bold header buttons, Denim Baggy Jeans
+title, 2-second showcase animation with color name only, mobile-friendly
+Shop, side zoom, working WhatsApp buttons, and pictures fixed on ALL pages
+(one photo per frame, full width).
+
+Full step-by-step guide + how to edit price/colors/photos: open README.md
